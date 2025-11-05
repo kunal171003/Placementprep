@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+# Ignore env files anywhere in the repo
+.env
+**/.env
+.env.*
+**/.env.*
+.env.local
+**/.env.local
+.DS_Store
+npm-debug.log
+*.log
