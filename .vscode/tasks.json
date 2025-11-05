@@ -16,6 +16,22 @@
 			"isBackground": false,
 			"problemMatcher": [],
 			"group": "build"
+		},
+		{
+			"label": "git-commit-initial",
+			"type": "shell",
+			"command": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"Set-Location -Path 'E:\\Placement_Platform'; git commit -m 'Initial commit: Placement Preparation Platform (MERN) with backend, frontend, docs, tests, and configs'\"",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "git-add-tasks",
+			"type": "shell",
+			"command": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"Set-Location -Path 'E:\\Placement_Platform'; git add .vscode/tasks.json; git commit -m 'chore: add VS Code tasks for git ops'\"",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
 		}
 	]
 }
